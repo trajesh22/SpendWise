@@ -1,3 +1,4 @@
+
 # SpendWise – Smart Expense Tracker
 
 SpendWise is a full-stack expense tracking application built using the MERN stack. It helps users manage their income and expenses, monitor their balance, and visualize their financial activity through interactive charts.
@@ -54,20 +55,25 @@ SpendWise/
 │   │   └── index.css
 │   └── package.json
 │
+├── screenshots/
+│   ├── login.png
+│   ├── dashboard.png
+│   └── transactions.png
+│
 ├── .gitignore
 └── README.md
 ```
 
 ## Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/trajesh22/SpendWise.git
 cd SpendWise
 ```
 
-### 2. Backend setup
+### 2. Backend Setup
 
 ```bash
 cd backend
@@ -90,7 +96,7 @@ npm run dev
 
 Backend runs at `http://localhost:5000`.
 
-### 3. Frontend setup
+### 3. Frontend Setup
 
 Open another terminal:
 
@@ -114,6 +120,20 @@ Frontend runs at `http://localhost:5173`.
 | DELETE | `/api/transactions/:id` | Delete transaction |
 
 Transaction endpoints require JWT authentication.
+
+## Screenshots
+
+### Login Page
+
+![SpendWise Login](screenshots/login.png)
+
+### Dashboard
+
+![SpendWise Dashboard](screenshots/dashboard.png)
+
+### Transactions
+
+![SpendWise Transactions](screenshots/transactions.png)
 
 ## Security
 
