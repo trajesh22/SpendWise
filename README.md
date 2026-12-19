@@ -1,4 +1,3 @@
-
 # SpendWise – Smart Expense Tracker
 
 SpendWise is a full-stack expense tracking application built using the MERN stack. It helps users manage their income and expenses, monitor their balance, and visualize their financial activity through interactive charts.
@@ -159,18 +158,46 @@ Transaction endpoints require JWT authentication.
 - Environment variables are used for sensitive configuration.
 - `.env` files and `node_modules` are excluded from Git.
 
+## Testing
+
+The following application workflows were manually checked during development:
+
+- User registration and login.
+- Adding income and expense transactions.
+- Editing and deleting transactions.
+- Dashboard balance and transaction summary calculations.
+- Chart display and updates.
+
+Additional security and invalid-input test cases are documented in the manual testing checklist and can be executed separately.
+
+## AI Development Experience – CodeZero
+
+CodeZero, a VS Code AI extension, was used during the development review and testing preparation of SpendWise. I used it to understand the existing code, identify possible improvements, and prepare manual test cases. I reviewed its suggestions against my project.
+
+### Task 1: Full-Stack Code Review
+
+- Used CodeZero to review the React frontend, Express backend, MongoDB models, authentication and transaction operations.
+- It helped identify possible bugs, missing validations and areas for improvement.
+- I independently checked the suggested findings against the actual source files.
+- No files were modified during this review.
+
+### Task 2: Authentication and Security Review
+
+- Used CodeZero to examine JWT authentication, password hashing, login validation, CORS configuration and transaction ownership checks.
+- It helped explain how authentication and user-level data protection work in the project.
+- I independently reviewed the relevant middleware, controllers and configuration files.
+- No files were modified during this review.
+
+### Task 3: Manual Testing Checklist
+
+- Used CodeZero to prepare a manual testing checklist for registration, login, transactions, dashboard calculations, unauthorized API access and input validation.
+- It provided test steps, expected results and the related source files or API endpoints.
+- I will execute the test cases manually and record the actual results separately.
+- CodeZero generated the checklist; it did not execute the tests.
+
 ## Future Improvements
 
 - Monthly spending reports
 - Budget planning
 - Export transactions to CSV
-- Enhanced analytics
-- Deployment to cloud hosting
-
-## Author
-
-**Rajesh Telagamsetti**
-
-GitHub: https://github.com/trajesh22
-
-Project: https://github.com/trajesh22/SpendWise
+- Enhanced
