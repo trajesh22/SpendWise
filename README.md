@@ -56,9 +56,12 @@ SpendWise/
 │   └── package.json
 │
 ├── screenshots/
-│   ├── login.png
-│   ├── dashboard.png
-│   └── transactions.png
+│   ├── Screenshot 2026-12-19 161357.png
+│   ├── Screenshot 2026-12-19 161402.png
+│   ├── Screenshot 2026-12-19 161408.png
+│   ├── Screenshot 2026-12-19 161414.png
+│   ├── Screenshot 2026-12-19 161418.png
+│   └── Screenshot 2026-12-19 161633.png
 │
 ├── .gitignore
 └── README.md
@@ -123,17 +126,29 @@ Transaction endpoints require JWT authentication.
 
 ## Screenshots
 
-### Login Page
+### Application Screenshot 1
 
-![SpendWise Login](screenshots/login.png)
+![SpendWise Screenshot 1](screenshots/Screenshot%202026-12-19%20161357.png)
 
-### Dashboard
+### Application Screenshot 2
 
-![SpendWise Dashboard](screenshots/dashboard.png)
+![SpendWise Screenshot 2](screenshots/Screenshot%202026-12-19%20161402.png)
 
-### Transactions
+### Application Screenshot 3
 
-![SpendWise Transactions](screenshots/transactions.png)
+![SpendWise Screenshot 3](screenshots/Screenshot%202026-12-19%20161408.png)
+
+### Application Screenshot 4
+
+![SpendWise Screenshot 4](screenshots/Screenshot%202026-12-19%20161414.png)
+
+### Application Screenshot 5
+
+![SpendWise Screenshot 5](screenshots/Screenshot%202026-12-19%20161418.png)
+
+### Application Screenshot 6
+
+![SpendWise Screenshot 6](screenshots/Screenshot%202026-12-19%20161633.png)
 
 ## Security
 
